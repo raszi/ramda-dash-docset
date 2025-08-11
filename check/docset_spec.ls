@@ -29,7 +29,7 @@ describe 'Index' ->
         err, row <- db.get 'select count(*) from searchIndex where type = "Function";'
         if err then throw err
         noOfFunctions = row[keys row |> head]
-        expect noOfFunctions .to.equal 257
+        expect noOfFunctions .to.equal 272
         done!
 
     specify 'contains all the categories', (done) ->
@@ -39,4 +39,3 @@ describe 'Index' ->
         noOfCategories = row[keys row |> head]
         expect noOfCategories .to.equal 8
         done!
-

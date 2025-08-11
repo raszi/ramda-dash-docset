@@ -34,8 +34,10 @@ install_dependencies:
 init: install_dependencies get_published_docs
 
 get_published_docs:
+	git config --global --add safe.directory /app
 	git submodule init
 	git submodule update
+
 update_published_docs:
 	cd vendor/ramda.github.io
 	git checkout master

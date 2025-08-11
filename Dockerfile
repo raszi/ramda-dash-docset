@@ -1,9 +1,7 @@
-FROM buildpack-deps:xenial
+FROM node:24
 
 RUN apt-get update
-
-RUN curl -sL https://deb.nodesource.com/setup_4.x | bash -
-RUN apt-get install -y nodejs
+RUN apt-get install -y --no-install-recommends python-is-python3
 
 RUN mkdir /app
 WORKDIR /app
